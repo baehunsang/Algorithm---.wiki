@@ -5,7 +5,7 @@ This is for my algorithm class.
 ### (1)incremental approach
 #### [Insertion sort](https://media.geeksforgeeks.org/wp-content/uploads/insertionsort.png)
 ### (2)divide and conquer
-#### merge sort, quick sort
+#### [merge sort](https://youtu.be/JSceec-wEyw), quick sort
 ### (3)using data structure
 #### heap sort
 ### (4)dynamic programming
