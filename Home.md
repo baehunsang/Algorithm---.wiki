@@ -2,6 +2,9 @@
 This is for my algorithm class.
 [How to edit(mark down)](https://gist.github.com/ihoneymon/652be052a0727ad59601)
 # Topics
+## 0. Terms
+> * Computational Problem
+> * Algorithm
 ## 1. Design techniques
 > ### (1)incremental approach
 > * #### [Insertion sort](https://github.com/baehunsang/Algorithm---/wiki/Insertion-sort)
