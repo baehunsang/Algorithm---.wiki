@@ -3,7 +3,7 @@ This is for my algorithm class.
 # Topics
 ## 1. Design techniques
 ### (1)incremental approach
-#### [Insertion sort](https://media.geeksforgeeks.org/wp-content/uploads/insertionsort.png)
+#### [Insertion sort](https://github.com/baehunsang/Algorithm---/wiki/Insertion-sort)
 ### (2)divide and conquer
 #### [merge sort](https://youtu.be/JSceec-wEyw), quick sort
 ### (3)using data structure
