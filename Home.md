@@ -5,7 +5,7 @@ This is for my algorithm class.
 ### (1)incremental approach
 #### [Insertion sort](https://github.com/baehunsang/Algorithm---/wiki/Insertion-sort)
 ### (2)divide and conquer
-#### [merge sort](https://youtu.be/JSceec-wEyw), quick sort
+#### [merge sort](https://github.com/baehunsang/Algorithm---/wiki/Merge-sort), quick sort
 ### (3)using data structure
 #### heap sort
 ### (4)dynamic programming
