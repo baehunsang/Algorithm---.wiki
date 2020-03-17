@@ -4,7 +4,7 @@ This is for my algorithm class.
 # Topics
 ## 0. Terms
 > * [Computational problem](https://github.com/baehunsang/Algorithm---/wiki/Computational-Problem)
-> * Algorithm
+> * [Algorithm](https://github.com/baehunsang/Algorithm---/wiki/Algorithm)
 ## 1. Design techniques
 > ### (1)incremental approach
 > * #### [Insertion sort](https://github.com/baehunsang/Algorithm---/wiki/Insertion-sort)
